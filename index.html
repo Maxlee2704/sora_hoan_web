@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sora — PhD researcher in computational social science, causal inference, and artificial intelligence.">
+<meta name="color-scheme" content="light dark">
+<title>Sora — Computational Social Science</title>
+<script>try{const t=localStorage.getItem('sora-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root {
+    --bg: #f8fafc;
+    --ink: #1e293b;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --accent: #2563eb;
+    --surface: #eff6ff;
+    --max: 1030px;
+    color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+        --bg: #0f172a;
+        --ink: #e2e8f0;
+        --muted: #94a3b8;
+        --line: #334155;
+        --accent: #60a5fa;
+        --surface: #1e293b;
+        color-scheme: dark;
+    }
+}
+
+:root[data-theme=dark] {
+    --bg: #0f172a;
+    --ink: #e2e8f0;
+    --muted: #94a3b8;
+    --line: #334155;
+    --accent: #60a5fa;
+    --surface: #1e293b;
+    color-scheme: dark;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:36px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:5px}button{font:inherit;color:inherit}::selection{background:var(--accent);color:var(--bg)}.wrap{width:min(var(--max),calc(100% - 96px));margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:90px;border-bottom:1px solid var(--line)}.brand{font-weight:700;letter-spacing:-.06em;font-size:25px}.nav{display:flex;align-items:center;gap:29px;font-size:13px;color:var(--muted)}.theme{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--line);background:transparent;border-radius:50%;cursor:pointer;margin-left:2px}.theme:hover{background:var(--surface)}.theme svg{width:16px;height:16px}.eyebrow,.section-no,.tag,.meta{font:11px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.10em;text-transform:uppercase;color:var(--muted)}.hero{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:72px;align-items:center;padding:104px 0 96px}.eyebrow{display:flex;gap:9px;align-items:center;color:var(--accent)}.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(66px,10vw,110px);line-height:.98;letter-spacing:-.07em;font-weight:400;margin:23px 0 18px}.role{font-size:19px;letter-spacing:-.025em;margin:0 0 20px;font-weight:500}.lead{max-width:595px;font-size:17px;line-height:1.85;color:var(--muted);margin:0}.hero-links{display:flex;gap:25px;margin-top:28px;font-size:13px;font-weight:600}.hero-links a{border-bottom:1px solid var(--accent);padding-bottom:2px}.art{align-self:center;display:flex;flex-direction:column;gap:10px}.art svg{width:100%;height:auto;display:block;color:var(--accent)}.art-caption{text-align:center;font-size:10px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}.section{border-top:1px solid var(--line);padding:43px 0 50px;display:grid;grid-template-columns:190px minmax(0,1fr);gap:42px}.section-no{color:var(--accent);margin-bottom:9px}.section h2{font-size:19px;letter-spacing:-.035em;font-weight:600;margin:0;line-height:1.3}.section p{color:var(--muted);margin:0 0 16px}.section p:last-child{margin-bottom:0}.interests{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.pill{font-size:12px;border:1px solid var(--line);padding:4px 11px;border-radius:3px;color:var(--muted)}.project{display:grid;grid-template-columns:54px minmax(0,1fr);gap:18px;padding:23px 0;border-bottom:1px solid var(--line)}.project:first-child{padding-top:0}.project:last-child{padding-bottom:0;border:0}.project-icon{background:var(--surface);border:1px solid var(--line);border-radius:4px;width:54px;height:54px;display:grid;place-items:center;color:var(--accent)}.project-icon svg{width:29px;height:29px}.project h3{margin:0 0 6px;font-size:19px;line-height:1.4;font-weight:600;letter-spacing:-.03em}.project p{font-size:14px;line-height:1.7;margin:0 0 8px}.tag{font-size:10px;letter-spacing:.05em}.placeholder{border-left:2px solid var(--line);padding-left:17px;font-size:14px}.contact{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:16px;color:var(--muted);font-size:13px}.contact span{border-bottom:1px dashed var(--line)}.footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;padding:24px 0 48px;color:var(--muted);font-size:12px}.footer a{white-space:nowrap}.skip{position:absolute;top:-100px;left:12px;padding:8px;background:var(--bg);z-index:2}.skip:focus{top:12px}
+@media(max-width:780px){.wrap{width:calc(100% - 48px)}.hero{gap:32px;grid-template-columns:1fr 150px;padding:76px 0 66px}.section{grid-template-columns:135px 1fr;gap:25px}.nav{gap:15px}.role{font-size:17px}.lead{font-size:16px}}
+@media(max-width:540px){.wrap{width:calc(100% - 40px)}.top{min-height:72px;flex-wrap:wrap;gap:5px;padding:14px 0}.brand{font-size:23px}.nav{gap:13px;font-size:12px}.nav .optional{display:none}.theme{width:30px;height:30px}.hero{display:block;padding:65px 0 55px}.art{display:none}h1{font-size:82px}.section{display:block;padding:30px 0 35px}.section-head{margin-bottom:23px}.section-no{margin-bottom:5px}.project{gap:13px;grid-template-columns:44px 1fr}.project-icon{width:44px;height:44px}.project h3{font-size:17px}.footer{padding-bottom:30px}.hero-links{gap:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.theme,.nav,.hero-links,.art,.footer a{display:none}.wrap{width:100%}.hero{padding:35px 0;display:block}.section{break-inside:avoid;padding:22px 0}body{background:white;color:black}}
+/* Publication category */
+.publication-category {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 24px 0 10px;
+    counter-reset: paper;
+}
+
+.publication-category:first-child {
+    margin-top: 0;
+}
+
+/* Publication item */
+.publication {
+    counter-increment: paper;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+/* Paper title */
+.publication h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 2px;
+    line-height: 1.3;
+}
+
+/* Automatic index */
+.publication h4::before {
+    content: "[" counter(paper) "] ";
+    font-weight: 600;
+}
+
+/* Authors */
+.publication p {
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.3;
+}
+
+/* Journal or conference information */
+.publication .venue {
+    font-style: italic;
+    opacity: 0.7;
+    margin: 0;
+}
+
+/* Publication links */
+.publication-links {
+    display: flex;
+    gap: 8px;
+    margin-top: 5px;
+}
+
+.publication-links a {
+    font-size: 12px;
+    color: inherit;
+    text-decoration: none;
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.publication a:hover {
+    text-decoration: underline;
+}
+
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    margin: 0 auto;
+}
+
+.brand.shine-text {
+    display: inline-block;
+    background: linear-gradient(
+        110deg,
+        var(--ink) 35%,
+        var(--accent) 45%,
+        #93c5fd 50%,
+        var(--accent) 55%,
+        var(--ink) 65%
+    );
+    background-size: 250% 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 4s linear infinite;
+}
+
+.brand.shine-text span {
+    -webkit-text-fill-color: var(--accent);
+}
+
+@keyframes shine {
+    0% {
+        background-position: 150% center;
+    }
+    60%, 100% {
+        background-position: -150% center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .brand.shine-text {
+        animation: none;
+    }
+}
+
+
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+<a class="brand shine-text" href="#top" aria-label="Sora home">sora<span style="color:var(--accent)">.</span></a>
+    <nav class="nav" aria-label="Main navigation"><a href="#about" class="optional">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="blog.html">Blog</a><button class="theme" id="theme" type="button" aria-label="Switch color theme" title="Switch color theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg></button></nav>
+</header>
+<main class="wrap" id="main">
+<section class="hero" aria-labelledby="name">
+<div><div class="eyebrow"><span class="dot"></span>PhD candidate</div><h1 id="name">Huu Hoan Le<span style="color:var(--accent)">.</span></h1><p class="role">Computational Social Science &amp; Artificial Intelligence</p><p class="lead">I study how computational methods can help us understand, explain, and simulate collective human behavior through digital trace data.</p><div class="hero-links">
+    <a href="lhhoan.ai@gmail.com">Email &nbsp;↗</a>
+    <a href="https://www.linkedin.com/in/huu-hoan-le-556383217/">Linkedin &nbsp;↗</a>
+    <a href="https://scholar.google.com/citations?user=iKLA1doAAAAJ&hl=en">Google Scholar &nbsp;↗</a>
+    <a href="https://www.researchgate.net/profile/Hoan-Le-24?ev=hdr_xprf">Research Gate &nbsp;↗</a>
+    <a href="https://www.scopus.com/authid/detail.uri?authorId=60438916700&origin=resultslist">Scopus &nbsp;↗</a>
+</div></div>
+<div class="art">
+    <img src="profile.png" alt="Huu Hoan Le" class="profile-photo">
+    <div class="art-caption">Huu Hoan Le</div>
+</div>
+</section>
+<section class="section" id="about"><div class="section-head"><div class="section-no">01 / About</div><h2>About me</h2></div><div><p>
+Hello everyone!
+I am Hoan, a member of the Image and Media Laboratory at Nagaoka University of Technology (Japan).
+My research interests focus on applying Large Language Models (LLMs) to Computational Social Science.
+I have experience working on NLP, Explainable AI, and time-series analysis. Recently, I have expanded my research interests into Causal AI, with applications to education and social media data.<br>
+If you’re interested in AI research, psychology, or interdisciplinary research, I’d be happy to connect and exchange ideas!
+Feel free to send me a connection request !!!
+<div class="interests"><span class="pill">Computational Social Science</span><span class="pill">Causal Inference</span><span class="pill">Natural Language Processing</span><span class="pill">Time-Series Analysis</span><span class="pill">Network Science</span></div></div></section>
+<section class="section" id="research"><div class="section-head"><div class="section-no">02 / Research</div><h2>Research directions</h2></div><div>
+<article class="project"><div class="project-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M4 27V5M4 27h24M7 23l5-7 5 3 5-10 6 4"/><circle cx="12" cy="16" r="1.7" fill="var(--surface)"/><circle cx="22" cy="9" r="1.7" fill="var(--surface)"/></svg></div><div><h3>Causal Topic Modeling</h3><p>Developing methods to identify and explain changes in collective attention, connecting semantic information with temporal and causal structure.</p><div class="tag">NLP · Causal graphs · Time series</div></div></article>
+<article class="project"><div class="project-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"><path d="M3 11 16 5l13 6-13 6-13-6Zm5 3v9c5 4 11 4 16 0v-9M29 11v11"/></svg></div><div><h3>Education</h3><p>Studying the dynamics of interest in generative AI among educators, and how these dynamics relate to professional training and technology adoption.</p><div class="tag">Technology adoption · Education · AI</div></div></article>
+<article class="project"><div class="project-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"><circle cx="16" cy="6" r="3"/><circle cx="6" cy="17" r="3"/><circle cx="26" cy="17" r="3"/><circle cx="16" cy="26" r="3"/><path d="M14 8L8 15M18 8L24 15M8 19L14 24M24 19L18 24M9 17H23"/></svg></div><div><h3>Explainable AI</h3><p>Developing interpretable and transparent AI methods to explain model predictions and uncover underlying mechanisms.</p><div class="tag">Explainable AI · Interpretability · Causal Reasoning</div></div></article>
+</div></section>
+<section class="section" id="publications">
+    <div class="section-head">
+        <div class="section-no">03 / Publications</div>
+        <h2>Publications</h2>
+    </div>
+
+    <div class="publication-list">
+
+        <!-- Journal Articles -->
+        <h3 class="publication-category">Journal Articles</h3>
+
+        <article class="publication">
+            <h4><a href="https://ieeexplore.ieee.org/document/11421942" target="_blank">Explainable Topic Modeling for Tracking User Interests Related to Social Events</a></h4>
+            <p><strong>Huu Hoan Le</strong>, Ryosuke Harakawa, Masahiro Iwahashi</p>
+            <p class="venue">IEEE Access, Vol. 14, pp. 36548 - 36563, 2026.</p>
+        </article>
+
+        <!-- International Conferences -->
+        <h3 class="publication-category">International Conferences</h3>
+
+        <article class="publication">
+            <h4><a href="https://ieeexplore.ieee.org/abstract/document/11819891" target="_blank">Explainable Multimodal Embeddings Using Vision Language Model and Topic Model</a></h4>
+            <p><strong>Huu Hoan Le</strong>, Ryosuke Harakawa, Masahiro Iwahashi</p>
+            <p class="venue">2026 IEEE 15th Global Conference on Consumer Electronics (GCCE)</p>
+        </article>
+
+        <article class="publication">
+            <h4>Explainable Public Interest Modeling Related to Social Events via Topic and Trend Analysis</h4>
+            <p><strong>Huu Hoan Le</strong>, Ryosuke Harakawa, Masahiro Iwahashi</p>
+            <p class="venue">12th International Conference on Computational Social Science (IC2S2)</p>
+        </article>
+
+        <article class="publication">
+            <h4><a href="https://ieeexplore.ieee.org/document/11275209" target="_blank">Multimodal Approach in Analyzing Topic Trends from Vietnamese Newspapers</a></h4>
+            <p><strong>Huu Hoan Le</strong>, Ryosuke Harakawa, Masahiro Iwahashi</p>
+            <p class="venue">2025 IEEE 14th Global Conference on Consumer Electronics (GCCE)</p>
+        </article>
+            
+        <article class="publication">
+            <h4>Exploring the Relationship Between Internet Users’ Search and News in Social Events Through Topic Extraction With Semantic and Trend Features</h4>
+            <p><strong>Huu Hoan Le</strong>, Ryosuke Harakawa, Masahiro Iwahashi</p>
+            <p class="venue">11th International Conference on Computational Social Science (IC2S2)</p>
+        </article>
+
+        <!-- Domestic Conferences -->
+        <h3 class="publication-category">Domestic Conferences (Japan)</h3>
+
+        <article class="publication">
+            <h4>視覚言語モデルとトピックモデルを用いたマルチモーダルクラスタリングのための説明可能な埋め込みに関する検討</h4>
+            <p><strong>Le Huu Hoan</strong>, 原川良介, 岩橋政宏</p>
+            <p class="venue">電子情報通信学会 信越支部大会</p>
+            <p class="publication-award">🏆 2026年度 電子情報通信学会 信越支部 学生奨励賞を受賞</p>
+        </article>
+
+        <article class="publication">
+            <h4><a href="https://www.ieice.org/publications/conferences/summary.php?id=FIT0000017274&expandable=2&ConfCd=F&session_num=1d&lecture_number=CF-007&year=2025&conf_type=F" target="_blank">A Note on a Topic Trend Analysis Method for Extracting Public Interest in Social Events</a></h4>
+            <p><strong>HOAN LE HUU</strong>, 原川良介, 岩橋政宏</p>
+            <p class="venue">2025年 情報科学技術フォーラム(FIT)</p>
+        </article>
+
+        <!-- Awards -->
+        <h3 class="publication-category">Awards</h3>
+
+        <article class="publication">
+            <h4>2026年度 電子情報通信学会 信越支部 学生奨励賞</h4>
+        </article>
+
+        <article class="publication">
+            <h4>令和8年度 長岡技術科学大学 電気電子情報系 系長賞</h4>
+        </article>
+    </div>
+</section>
+</main>
+<footer class="wrap footer"><span>© <span id="year">2026</span> Sora</span><a href="#top">Back to top ↑</a></footer>
+<script>
+const root=document.documentElement, toggle=document.getElementById('theme');
+const moon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg>';
+const sun='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19"/></svg>';
+const system=matchMedia('(prefers-color-scheme: dark)');
+function dark(){return root.dataset.theme?root.dataset.theme==='dark':system.matches}
+function update(){toggle.innerHTML=dark()?sun:moon;toggle.setAttribute('aria-label',dark()?'Switch to light theme':'Switch to dark theme');toggle.title=toggle.getAttribute('aria-label')}
+toggle.addEventListener('click',()=>{root.dataset.theme=dark()?'light':'dark';try{localStorage.setItem('sora-theme',root.dataset.theme)}catch(e){}update()});
+if(system.addEventListener)system.addEventListener('change',update);update();document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
