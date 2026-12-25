@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sora — PhD researcher in computational social science, causal inference, and artificial intelligence.">
+<meta name="color-scheme" content="light dark">
+<title>CAWAI: Causal-Aware Information Retrieval | Huu Hoan Le</title>
+<script>try{const t=localStorage.getItem('sora-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root {
+    --bg: #f8fafc;
+    --ink: #1e293b;
+    --muted: #64748b;
+    --line: #e2e8f0;
+    --accent: #2563eb;
+    --surface: #eff6ff;
+    --max: 1030px;
+    color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+        --bg: #0f172a;
+        --ink: #e2e8f0;
+        --muted: #94a3b8;
+        --line: #334155;
+        --accent: #60a5fa;
+        --surface: #1e293b;
+        color-scheme: dark;
+    }
+}
+
+:root[data-theme=dark] {
+    --bg: #0f172a;
+    --ink: #e2e8f0;
+    --muted: #94a3b8;
+    --line: #334155;
+    --accent: #60a5fa;
+    --surface: #1e293b;
+    color-scheme: dark;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:36px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:5px}button{font:inherit;color:inherit}::selection{background:var(--accent);color:var(--bg)}.wrap{width:min(var(--max),calc(100% - 96px));margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:90px;border-bottom:1px solid var(--line)}.brand{font-weight:700;letter-spacing:-.06em;font-size:25px}.nav{display:flex;align-items:center;gap:29px;font-size:13px;color:var(--muted)}.theme{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--line);background:transparent;border-radius:50%;cursor:pointer;margin-left:2px}.theme:hover{background:var(--surface)}.theme svg{width:16px;height:16px}.eyebrow,.section-no,.tag,.meta{font:11px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.10em;text-transform:uppercase;color:var(--muted)}.hero{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:72px;align-items:center;padding:104px 0 96px}.eyebrow{display:flex;gap:9px;align-items:center;color:var(--accent)}.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(66px,10vw,110px);line-height:.98;letter-spacing:-.07em;font-weight:400;margin:23px 0 18px}.role{font-size:19px;letter-spacing:-.025em;margin:0 0 20px;font-weight:500}.lead{max-width:595px;font-size:17px;line-height:1.85;color:var(--muted);margin:0}.hero-links{display:flex;gap:25px;margin-top:28px;font-size:13px;font-weight:600}.hero-links a{border-bottom:1px solid var(--accent);padding-bottom:2px}.art{align-self:center;display:flex;flex-direction:column;gap:10px}.art svg{width:100%;height:auto;display:block;color:var(--accent)}.art-caption{text-align:center;font-size:10px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}.section{border-top:1px solid var(--line);padding:43px 0 50px;display:grid;grid-template-columns:190px minmax(0,1fr);gap:42px}.section-no{color:var(--accent);margin-bottom:9px}.section h2{font-size:19px;letter-spacing:-.035em;font-weight:600;margin:0;line-height:1.3}.section p{color:var(--muted);margin:0 0 16px}.section p:last-child{margin-bottom:0}.interests{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.pill{font-size:12px;border:1px solid var(--line);padding:4px 11px;border-radius:3px;color:var(--muted)}.project{display:grid;grid-template-columns:54px minmax(0,1fr);gap:18px;padding:23px 0;border-bottom:1px solid var(--line)}.project:first-child{padding-top:0}.project:last-child{padding-bottom:0;border:0}.project-icon{background:var(--surface);border:1px solid var(--line);border-radius:4px;width:54px;height:54px;display:grid;place-items:center;color:var(--accent)}.project-icon svg{width:29px;height:29px}.project h3{margin:0 0 6px;font-size:19px;line-height:1.4;font-weight:600;letter-spacing:-.03em}.project p{font-size:14px;line-height:1.7;margin:0 0 8px}.tag{font-size:10px;letter-spacing:.05em}.placeholder{border-left:2px solid var(--line);padding-left:17px;font-size:14px}.contact{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:16px;color:var(--muted);font-size:13px}.contact span{border-bottom:1px dashed var(--line)}.footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;padding:24px 0 48px;color:var(--muted);font-size:12px}.footer a{white-space:nowrap}.skip{position:absolute;top:-100px;left:12px;padding:8px;background:var(--bg);z-index:2}.skip:focus{top:12px}
+@media(max-width:780px){.wrap{width:calc(100% - 48px)}.hero{gap:32px;grid-template-columns:1fr 150px;padding:76px 0 66px}.section{grid-template-columns:135px 1fr;gap:25px}.nav{gap:15px}.role{font-size:17px}.lead{font-size:16px}}
+@media(max-width:540px){.wrap{width:calc(100% - 40px)}.top{min-height:72px;flex-wrap:wrap;gap:5px;padding:14px 0}.brand{font-size:23px}.nav{gap:13px;font-size:12px}.nav .optional{display:none}.theme{width:30px;height:30px}.hero{display:block;padding:65px 0 55px}.art{display:none}h1{font-size:82px}.section{display:block;padding:30px 0 35px}.section-head{margin-bottom:23px}.section-no{margin-bottom:5px}.project{gap:13px;grid-template-columns:44px 1fr}.project-icon{width:44px;height:44px}.project h3{font-size:17px}.footer{padding-bottom:30px}.hero-links{gap:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{.theme,.nav,.hero-links,.art,.footer a{display:none}.wrap{width:100%}.hero{padding:35px 0;display:block}.section{break-inside:avoid;padding:22px 0}body{background:white;color:black}}
+/* Publication category */
+.publication-category {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 24px 0 10px;
+    counter-reset: paper;
+}
+
+.publication-category:first-child {
+    margin-top: 0;
+}
+
+/* Publication item */
+.publication {
+    counter-increment: paper;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+/* Paper title */
+.publication h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 2px;
+    line-height: 1.3;
+}
+
+/* Automatic index */
+.publication h4::before {
+    content: "[" counter(paper) "] ";
+    font-weight: 600;
+}
+
+/* Authors */
+.publication p {
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.3;
+}
+
+/* Journal or conference information */
+.publication .venue {
+    font-style: italic;
+    opacity: 0.7;
+    margin: 0;
+}
+
+/* Publication links */
+.publication-links {
+    display: flex;
+    gap: 8px;
+    margin-top: 5px;
+}
+
+.publication-links a {
+    font-size: 12px;
+    color: inherit;
+    text-decoration: none;
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.publication a:hover {
+    text-decoration: underline;
+}
+
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    margin: 0 auto;
+}
+
+.brand.shine-text {
+    display: inline-block;
+    background: linear-gradient(
+        110deg,
+        var(--ink) 35%,
+        var(--accent) 45%,
+        #93c5fd 50%,
+        var(--accent) 55%,
+        var(--ink) 65%
+    );
+    background-size: 250% 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 4s linear infinite;
+}
+
+.brand.shine-text span {
+    -webkit-text-fill-color: var(--accent);
+}
+
+@keyframes shine {
+    0% {
+        background-position: 150% center;
+    }
+    60%, 100% {
+        background-position: -150% center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .brand.shine-text {
+        animation: none;
+    }
+}
+
+.article-figure {
+    margin: 30px auto;
+    text-align: center;
+}
+
+.article-figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.article-figure figcaption {
+    margin-top: 12px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--muted);
+}
+
+
+
+/* Blog layout */
+.blog-container { max-width: 850px; margin: 0 auto; }
+.blog-hero { padding: 80px 0 45px; }
+.blog-hero h1 { font-size: clamp(55px, 8vw, 90px); margin: 18px 0; }
+.blog-hero p { color: var(--muted); max-width: 650px; margin: 0; }
+.nav a.active { color: var(--accent); font-weight: 600; }
+.blog-list { margin-bottom: 50px; border-top: 1px solid var(--line); }
+.blog-post { padding: 25px 0; border-bottom: 1px solid var(--line); }
+.blog-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font: 11px/1.5 ui-monospace, Consolas, monospace; color: var(--muted); }
+.blog-meta span { color: var(--accent); }
+.blog-post h2 { font-size: 21px; font-weight: 600; letter-spacing: -.035em; line-height: 1.4; margin: 8px 0 4px; }
+.blog-post p { font-size: 14px; color: var(--muted); margin: 0 0 8px; }
+.read-more { font-size: 13px; font-weight: 500; color: var(--accent); }
+.read-more:hover { text-decoration: underline; }
+@media (max-width: 540px) {
+    .blog-hero { padding: 50px 0 30px; }
+    .blog-hero h1 { font-size: 60px; }
+    .blog-post { padding: 20px 0; }
+    .blog-post h2 { font-size: 18px; }
+    .nav { flex-wrap: wrap; }
+}
+
+
+.article { max-width: 760px; margin: 0 auto; padding: 60px 0; overflow-wrap: break-word; }
+.article h1 { font-size: clamp(38px, 6vw, 66px); line-height: 1.12; letter-spacing: -.045em; }
+.article h2 { font-size: 24px; margin: 38px 0 12px; letter-spacing: -.03em; }
+.article p, .article li { line-height: 1.85; }
+.article a { color: var(--accent); }
+.article a:hover { text-decoration: underline; }
+.article .intro { color: var(--muted); font-size: 19px; }
+.article .article-meta { color: var(--muted); font-size: 13px; margin: 18px 0 30px; }
+.article .back { font-size: 13px; }
+.article blockquote { margin: 24px 0; padding: 12px 20px; border-left: 3px solid var(--accent); background: var(--surface); }
+.article .references { font-size: 14px; color: var(--muted); }
+@media(max-width:540px) { .article { padding: 38px 0; } .nav { flex-wrap: wrap; } }
+.equation { display:flex; justify-content:space-between; gap:16px; align-items:center; padding:18px; margin:24px 0; background:var(--surface); border:1px solid var(--line); font-family:Georgia,serif; overflow-x:auto; }
+.equation span:first-child { margin:auto; white-space:nowrap; }
+
+.table-wrapper {
+    overflow-x: auto;
+    margin: 25px 0;
+}
+
+.article-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.article-table th,
+.article-table td {
+    width: 50%;
+    padding: 12px 16px;
+    border: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+}
+
+.article-table th {
+    background: var(--surface);
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.article-table tbody tr:hover {
+    background: var(--surface);
+}
+
+.article-table caption {
+    caption-side: bottom;
+    margin-top: 12px;
+    font-size: 13px;
+    color: var(--muted);
+}
+</style>
+</head>
+<body id="top">
+
+    <div class="wrap">
+
+        <header class="top">
+            <a class="brand shine-text" href="../index.html">
+                sora<span style="color:var(--accent)">.</span>
+            </a>
+
+            <nav class="nav">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#research">Research</a>
+                <a href="../index.html#publications">Publications</a>
+                <a href="../blog.html" class="active" aria-current="page">Blog</a>
+                <button class="theme" id="theme" type="button" aria-label="Switch color theme" title="Switch color theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/></svg></button>
+            </nav>
+        </header>
+
+ <main class="article">
+    <a class="back" href="../../blog.html">← Back to Blog</a>
+    <article>
+        <header>
+            <div class="eyebrow" style="margin-top:28px"><span class="dot"></span> Research</div>
+            <h1>CAWAI: Causal-Aware Information Retrieval<span style="color:var(--accent)">.</span></h1>
+            <div class="article-meta">Reading notes by Huu Hoan Le</div>
+        </header>
+        <h2>1. Background</h2>
+        <p>Most popular retrieval systems rely primarily on semantic similarity between a query and database entries to retrieve the top <em>n</em> data points. In other words, these systems retrieve data based on semantic associations rather than explicitly modeled causal relationships.</p>
+        <h2>2. CAWAI</h2>
+        <p>Unlike previous approaches, CAWAI <a href="#ref-1">[1]</a> introduces a retrieval method that considers causal relationships between queries and database entries. It uses contrastive learning to optimize both semantic and causal representations.</p>
+        <p>The training datasets represent causal relationships through textual descriptions of cause–effect event pairs.</p>
+        <p>The example positive pairs are shown in Table <a href="#tab-1">1</a>.</p>
+        <li id="tab-1">
+        <div class="table-wrapper">
+        <table class="article-table">
+            <thead>
+                <tr>
+                    <th>Cause</th>
+                    <th>Effect</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>He was infected with gram-positive bacteria.</td>
+                    <td>The doctor raised the lysozyme in his body.</td>
+                </tr>
+                <tr>
+                    <td>Pneumonia pervaded in this area.</td>
+                    <td>Many people died of Pneumonia.</td>
+                </tr>
+                <tr>
+                    <td>Tom wanted to prevent cancer.</td>
+                    <td>The doctor told him to eat more foods containing Vitamin C.</td>
+                </tr>
+            </tbody>
+            <caption>
+                Table 1. Examples of cause–effect event pairs.
+            </caption>
+        </table>
+        </div>
+        </li>
+
+        <p>The overview of CAWAI is shown in Fig. <a href="#img-1">1</a>.</p>
+        <li id="img-1">
+        <figure class="article-figure">
+            <img src="./cawai_overview_2.png"
+            alt="Overview of the CAWAI architecture"
+            loading="lazy">
+        <figcaption>
+        <strong>Figure 1.</strong> Overview of the CAWAI architecture.
+        Source: Original paper [1].
+        </figcaption>
+        </figure>
+        </li>
+        <p>Specifically, CAWAI includes three different encoders: a cause encoder, an effect encoder, and a semantic encoder. The semantic encoder uses a language model to learn semantic features from text. To learn cause–effect relationships, two separate encoders are introduced. Consequently, identical texts can have different numerical representations depending on whether they serve as a cause or an effect.</p>
+        <p>The overall loss is computed as:</p>
+        <div class="equation"><span><i>L</i><sub>total</sub> = β (<i>L</i><sub>sem,c</sub> + <i>L</i><sub>sem,e</sub>) + <i>L</i><sub>c</sub> + <i>L</i><sub>e</sub></span><span></span></div>
+        <p>Here, <i>L</i><sub>total</sub> is the total loss; <i>L</i><sub>sem,c</sub> is the loss between the semantic and cause representations, and <i>L</i><sub>sem,e</sub> is the loss between the semantic and effect representations. These two loss functions aim to preserve the semantic similarity of the original inputs.</p>
+        <p>Meanwhile, <i>L</i><sub>c</sub> and <i>L</i><sub>e</sub> are contrastive losses between cause and effect. For a cause–effect pair, the effect representation is brought closer to the semantic representation of the cause, and the cause representation is brought closer to the semantic representation of the effect. Positive pairs are encouraged to be closer than negative pairs.</p>
+        <h2>3. Limitation </h2>
+        <blockquote>Although CAWAI has demonstrated its potential for retrieving causally related events, it learns causal relationships from textual descriptions of events without explicitly modeling their temporal dynamics through time-series data.</blockquote>
+        <h2>References</h2>
+        <ol class="references"><li id="ref-1">H. Shin and W. Hwang, “Causal retrieval with semantic consideration,” in NeurIPS 2024 Causal Representation Learning Workshop, 2024. [Online]. Available: https://openreview.net/forum?id=JuylcmuDu4</li></ol>
+    </article>
+    <a class="back" href="../../blog.html">← Back to Blog</a>
+</main>
+        <footer class="footer">
+            <span>© 2026 Huu Hoan Le</span>
+            <a href="#top">Back to top ↑</a>
+        </footer>
+
+    </div>
+
+<script>
+    const root = document.documentElement;
+    const themeButton = document.getElementById("theme");
+    const preference = window.matchMedia("(prefers-color-scheme: dark)");
+    const moonIcon = themeButton.innerHTML;
+    const sunIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></svg>`;
+    function isDark() {
+        return root.dataset.theme ? root.dataset.theme === "dark" : preference.matches;
+    }
+    function updateThemeIcon() {
+        themeButton.innerHTML = isDark() ? sunIcon : moonIcon;
+        const label = isDark() ? "Switch to light mode" : "Switch to dark mode";
+        themeButton.setAttribute("aria-label", label);
+        themeButton.title = label;
+    }
+    themeButton.addEventListener("click", () => {
+        root.dataset.theme = isDark() ? "light" : "dark";
+        try { localStorage.setItem("sora-theme", root.dataset.theme); } catch (e) {}
+        updateThemeIcon();
+    });
+    preference.addEventListener("change", updateThemeIcon);
+    updateThemeIcon();
+</script>
+
+</body>
+</html>
